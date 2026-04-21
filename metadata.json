@@ -1,0 +1,8 @@
+{
+  "name": "PulseBridge: ML-Powered Healthcare",
+  "description": "A revolutionary platform linking organ donors, hospitals, and recipients with the power of ML and IoT, ensuring safe and efficient medical logistics.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
